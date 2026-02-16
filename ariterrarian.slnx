@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ariterrarian/ariterrarian.vcxproj" Id="3ed8d078-f663-4bfb-8b40-9eb858c558e7" />
+</Solution>
